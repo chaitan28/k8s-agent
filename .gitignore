@@ -1,0 +1,7 @@
+venv/
+k8s-agent/
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key
